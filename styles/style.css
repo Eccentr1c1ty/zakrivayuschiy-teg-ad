@@ -68,6 +68,7 @@
 
 .card__media {
   position: relative;
+  overflow: hidden;
   isolation: isolate;
   border-block: 2px solid currentColor;
 }
@@ -80,14 +81,30 @@
   object-position: center;
 }
 
-.card__image--start { filter: brightness(0.94); }
-.card__image--blank { filter: grayscale(0.78); }
-.card__image--progress { filter: saturate(1.7); }
-.card__image--doubt { filter: hue-rotate(35deg); }
-.card__image--support { filter: sepia(0.58); }
-.card__image--detour { filter: invert(0.16); }
-.card__image--focus { filter: contrast(1.3); }
-.card__image--now { filter: hue-rotate(-32deg) saturate(1.25) brightness(1.15); }
+.card__image--start {
+  filter: brightness(0.94);
+}
+.card__image--blank {
+  filter: grayscale(0.78);
+}
+.card__image--progress {
+  filter: saturate(2.4);
+}
+.card__image--doubt {
+  filter: hue-rotate(24deg);
+}
+.card__image--support {
+  filter: invert(0.72);
+}
+.card__image--detour {
+  filter: sepia(0.67);
+}
+.card__image--focus {
+  filter: blur(7px);
+}
+.card__image--now {
+  filter: hue-rotate(63deg) saturate(1.25) brightness(1.15);
+}
 
 .card__label {
   position: absolute;
