@@ -5,3 +5,5 @@
 Для запуска откройте проект через локальный HTTP-сервер. Он нужен для загрузки SVG-спрайта из отдельного файла.
 
 [Репозиторий проекта](https://github.com/Eccentr1c1ty/zakrivayuschiy-teg-ad)
+
+[Сайт на GitHub Pages](https://eccentr1c1ty.github.io/zakrivayuschiy-teg-ad/)
